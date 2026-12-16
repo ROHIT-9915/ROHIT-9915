@@ -7,7 +7,7 @@
 
 # Hey, I'm Rohit! 👋
 
-### Software Engineer | Backend Development | Open Source | Problem Solving
+### Student | Backend Development | Open Source | Problem Solving
 
 Building things, solving interesting problems, and understanding how technology works under the hood.
 
@@ -23,13 +23,12 @@ Building things, solving interesting problems, and understanding how technology 
 
 I'm a software engineer who enjoys exploring the intersection of problem-solving, software architecture, and building practical applications.
 
-- 🎓 Studied Computer Science at **IIT Mandi**.
+- 🎓 Studying Computer Science at **IIT Mandi**.
 - 💼 Completed a software engineering internship at **Scaler**.
-- 🚀 Placed at **Eternal** as a Software Development Engineer.
 - 🧠 Interested in backend engineering, distributed systems, and system design.
 - 💻 Enjoy competitive programming and exploring CTF challenges.
 - 🌱 Currently exploring **Go, backend engineering, and open-source development**.
-- 🎯 Working towards meaningful open-source contributions and **Google Summer of Code (GSoC)**.
+- 🎯 Working towards meaningful open-source contributions.
 
 I believe in learning by building, understanding the fundamentals, and continuously improving as an engineer.
 
